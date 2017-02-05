@@ -10,5 +10,5 @@ Want to find a definiton ? Use the `GetWordAsync()` function !
 
 ```cs
 // Where client is an UrbanClient
-var myDefiniton = await client.GetWordAsync();
+var myDefiniton = await client.GetWordAsync("kek");
 ```
