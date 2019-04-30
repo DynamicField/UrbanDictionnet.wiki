@@ -6,7 +6,7 @@ To first use this library, you should create an instance of `UrbanClient`.
 var client = new UrbanClient();
 ```
 
-Want to find a definiton ? Use the `GetWordAsync()` function !
+Want to find a definiton? Use the `GetWordAsync()` function! It' easy.
 
 ```cs
 // Where client is an UrbanClient
